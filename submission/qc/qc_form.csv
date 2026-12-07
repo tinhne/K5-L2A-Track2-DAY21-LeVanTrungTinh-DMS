@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g01-c1,g01-c1,pass,SCHEMA_ENUM-f53f53cbdf;SCHEMA_ENUM-a96bd28481,"reports/after/summary.json: 0 SCHEMA_ENUM/MISSING_FIELD across 480 frames (fixed review_reason None->none)",B,2026-12-07,68483fe04394
+A,A2,g01-c1,g01-c1,pass,,"reports/after/summary.json: 0 EYE_AGGREGATE_MISMATCH; EAR open/half/closed consistent on job 46",B,2026-12-07,68483fe04394
+A,A3,g01-c1,g01-c1,pass,,"work/after/states.csv: no unflagged occlusion guessing; asymmetric eye marked unknown+asymmetric",B,2026-12-07,68483fe04394
+A,A4,g01-c1,g01-c1,pass,,"manifest/clips.csv: g01-c1 modality=synthetic_rgb recorded accurately",B,2026-12-07,68483fe04394
+A,A5,g01-c1,g01-c1,pass,,"reports/after/summary.json: 0 UNKNOWN_NO_REASON, 0 REVIEW_FLAG; can_review=true on unknown frames",B,2026-12-07,68483fe04394
+A,A6,g01-c1,g01-c1,pass,,"reports/after/summary.json: 3 anchors x 50 pts (150 pts), 1 group per image, 0 BAD_GROUP/VISIBILITY_MIN",B,2026-12-07,68483fe04394
+A,A7,g01-c1,g01-c1,pass,,"job 47 manual landmark/box review + qc/agreement.json NME=0.00975 vs c1-r2",B,2026-12-07,68483fe04394
+A,A8,g01-c1,g01-c1,pass,,"driver_id=drv-g01, face_uid=g01-c1-drv, license_id=CC0-synthetic, permission_ref=perm-synth-0001",B,2026-12-07,68483fe04394
+B,B1,g01-c1,g01-c1,pass,,"reports/after/summary.json: 0 EVENT_RANGE across 3 events in frames 0..479",B,2026-12-07,68483fe04394
+B,B2,g01-c1,g01-c1,pass,EVENT_DURATION-af1e991e14,"work/after/events.csv: 2 confirmed eyes_closed (18..33, 278..293 = 16 fr); 468..479 (12 fr) pending",B,2026-12-07,68483fe04394
+B,B3,g01-c1,g01-c1,pass,,"qc/agreement.json: boundaries exact match (start_err=0, end_err=0, tIoU=1.0)",B,2026-12-07,68483fe04394
+B,B4,g01-c1,g01-c1,pass,,"qc/agreement.json: events TP=2, FP=0, FN=0, F1=1.0",B,2026-12-07,68483fe04394
+B,B5,g01-c1,g01-c1,pass,,"reports/after/summary.json: 0 EVENT_OVERLAP; track saved cleanly in CVAT job 46",B,2026-12-07,68483fe04394
+B,B6,g01-c1,g01-c1,pass,EVENT_DURATION-af1e991e14,"partial_end event 468..479 marked pending with review_reason=partial_event per Guideline 4.2",B,2026-12-07,68483fe04394
+B,B7,g01-c1,g01-c1,pass,,"work/after/events.csv consistent with exports/after/day21-g01-state-g01-c1.zip (dms-lab-v1.1)",B,2026-12-07,68483fe04394
+A,A6,g01-c1r,g01-c1r,pass,,"job 47 frame 3: 50 IDs, 7 clusters, group=4, matphai outside with visibility_reason=pose",B,2026-12-07,68483fe04394
+A,A7,g01-c1r,g01-c1r,pass,,"job 47 frame 3: manual check against target center (336, 348) on LaPa pose image",B,2026-12-07,68483fe04394
+A,A8,g01-c1r,g01-c1r,pass,,"face_uid=g01-c1r-drv, license_id=LaPa-non-commercial-teaching, permission_ref=lapa-licence-teaching",B,2026-12-07,68483fe04394
+A,A1,g01-c2,g01-c2,pass,SCHEMA_ENUM-7b9cae52c7,"reports/after/summary.json: 0 SCHEMA_ENUM/MISSING_FIELD across 480 frames (fixed review_reason None->none)",B,2026-12-07,68483fe04394
+A,A2,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 EYE_AGGREGATE_MISMATCH on job 48",B,2026-12-07,68483fe04394
+A,A3,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 UNKNOWN_NO_REASON / EVENT_STATE_CONFLICT on job 48",B,2026-12-07,68483fe04394
+A,A4,g01-c2,g01-c2,pass,,"manifest/clips.csv: g01-c2 recorded strictly as modality=simulated_gray (not NIR)",B,2026-12-07,68483fe04394
+A,A5,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 UNKNOWN_NO_REASON, 0 REVIEW_FLAG on g01-c2",B,2026-12-07,68483fe04394
+A,A6,g01-c2,g01-c2,pass,,"reports/after/summary.json: 3 anchors x 50 pts (150 pts), 1 group per image, 0 landmark flags",B,2026-12-07,68483fe04394
+A,A7,g01-c2,g01-c2,pass,,"job 49: tight face boxes & 50 landmarks verified across f00057, f00179, f00274",B,2026-12-07,68483fe04394
+A,A8,g01-c2,g01-c2,pass,,"driver_id=drv-g01, face_uid=g01-c2-drv, license_id=CC0-synthetic, permission_ref=perm-synth-0001",B,2026-12-07,68483fe04394
+B,B1,g01-c2,g01-c2,pass,,"work/after/events.csv: 0 out-of-range events in frames 0..479",B,2026-12-07,68483fe04394
+B,B2,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 EVENT_DURATION on g01-c2 (no event met >=16/30 frame threshold)",B,2026-12-07,68483fe04394
+B,B3,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 EVENT_STATE_CONFLICT on g01-c2",B,2026-12-07,68483fe04394
+B,B4,g01-c2,g01-c2,pass,,"work/after/states.csv: no missed qualifying runs on g01-c2",B,2026-12-07,68483fe04394
+B,B5,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 EVENT_OVERLAP; job 48 saved cleanly",B,2026-12-07,68483fe04394
+B,B6,g01-c2,g01-c2,pass,,"reports/after/summary.json: 0 EVENT_UNKNOWN on g01-c2",B,2026-12-07,68483fe04394
+B,B7,g01-c2,g01-c2,pass,,"work/after/states.csv consistent with exports/after/day21-g01-state-g01-c2.zip (dms-lab-v1.1)",B,2026-12-07,68483fe04394
+A,A6,g01-c2r,g01-c2r,pass,,"job 49 frame 3: 50 IDs, 7 clusters, group=4, 0 BAD_GROUP/MISSING_POINT_ID",B,2026-12-07,68483fe04394
+A,A7,g01-c2r,g01-c2r,pass,,"job 49 frame 3: tight face box calibrated around target center (262, 302)",B,2026-12-07,68483fe04394
+A,A8,g01-c2r,g01-c2r,pass,,"face_uid=g01-c2r-drv, license_id=LaPa-non-commercial-teaching, permission_ref=lapa-licence-teaching",B,2026-12-07,68483fe04394
+A,A1,g01-c3,g01-c3,pass,SCHEMA_ENUM-3ee4c4aa87;SCHEMA_ENUM-96090e2f12,"reports/after/summary.json: 0 SCHEMA_ENUM/MISSING_FIELD across 480 frames (fixed review_reason None->none)",B,2026-12-07,68483fe04394
+A,A2,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 EYE_AGGREGATE_MISMATCH on job 50",B,2026-12-07,68483fe04394
+A,A3,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 UNKNOWN_NO_REASON / EVENT_STATE_CONFLICT on job 50",B,2026-12-07,68483fe04394
+A,A4,g01-c3,g01-c3,pass,,"manifest/clips.csv: g01-c3 modality=synthetic_rgb recorded accurately",B,2026-12-07,68483fe04394
+A,A5,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 UNKNOWN_NO_REASON, 0 REVIEW_FLAG on g01-c3",B,2026-12-07,68483fe04394
+A,A6,g01-c3,g01-c3,pass,,"reports/after/summary.json: 3 anchors x 50 pts (150 pts), 1 group per image, 0 landmark flags",B,2026-12-07,68483fe04394
+A,A7,g01-c3,g01-c3,pass,,"job 51: tight face boxes & 50 landmarks verified across f00095, f00170, f00217",B,2026-12-07,68483fe04394
+A,A8,g01-c3,g01-c3,pass,,"driver_id=drv-g01, face_uid=g01-c3-drv, license_id=CC0-synthetic, permission_ref=perm-synth-0001",B,2026-12-07,68483fe04394
+B,B1,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 EVENT_RANGE for yawn event 282..311",B,2026-12-07,68483fe04394
+B,B2,g01-c3,g01-c3,pass,,"work/after/events.csv: yawn 282..311 = 30 frames (1.000s >= 1.0s threshold)",B,2026-12-07,68483fe04394
+B,B3,g01-c3,g01-c3,pass,,"reports/after/summary.json: yawn_event boundaries start=282, end+1=312 consistent with mouth=yawn",B,2026-12-07,68483fe04394
+B,B4,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 EVENT_STATE_CONFLICT across 480 frames",B,2026-12-07,68483fe04394
+B,B5,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 EVENT_OVERLAP; job 50 saved cleanly",B,2026-12-07,68483fe04394
+B,B6,g01-c3,g01-c3,pass,,"reports/after/summary.json: 0 EVENT_UNKNOWN on g01-c3",B,2026-12-07,68483fe04394
+B,B7,g01-c3,g01-c3,pass,,"work/after/events.csv consistent with exports/after/day21-g01-state-g01-c3.zip (dms-lab-v1.1)",B,2026-12-07,68483fe04394
+A,A6,g01-c3r,g01-c3r,pass,,"job 51 frame 3: 50 IDs, 7 clusters, group=4, 0 BAD_GROUP/MISSING_POINT_ID",B,2026-12-07,68483fe04394
+A,A7,g01-c3r,g01-c3r,pass,,"job 51 frame 3: tight face box calibrated around target center (343, 394)",B,2026-12-07,68483fe04394
+A,A8,g01-c3r,g01-c3r,pass,,"face_uid=g01-c3r-drv, license_id=LaPa-non-commercial-teaching, permission_ref=lapa-licence-teaching",B,2026-12-07,68483fe04394
