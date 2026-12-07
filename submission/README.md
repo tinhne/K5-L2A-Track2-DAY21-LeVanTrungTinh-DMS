@@ -10,11 +10,11 @@ Thư mục nộp bài của nhóm `day21-g01` (`driver_id=drv-g01`) cho bài lab
 
 ## Bảng đóng góp thành viên
 
-| Thành viên | Vai trò | Đóng góp |
-|---|---|---|
-| A (`tinhne`) | Annotator `c1` & Data Engineer | Gán nhãn `g01-c1` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c1r`); gom đủ 8 ZIP (6 ZIP chính + 2 ZIP overlap), khử PII trong `annotations.xml`, chạy `normalize`, `check`, `compare`, `qc` và đóng gói `submission/`. |
-| B (`ThachDuc123`) | Annotator `c2`, Overlap Annotator `c1-r2` & QC | Gán nhãn `g01-c2` (video `simulated_gray` + 4 ảnh landmark gồm ảnh thật `g01-c2r`); gán độc lập bản overlap `g01-c1-r2` (video `g01-c1` + 3 ảnh tổng hợp); chuẩn bị và điền phiếu `qc/qc_form.csv`. |
-| C (`quangthang311`) | Annotator `c3`, Reviewer/Adjudicator & Report | Gán nhãn `g01-c3` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c3r`); đối chiếu flag trên CVAT để ghi `qc/review_log.csv`, phân xử bất đồng giữa `c1` và `c1-r2`, soạn `submission/README.md` và `submission/report.md`. |
+| Thành viên | Họ tên | MSSV | Vai trò | Đóng góp |
+|---|---|---|---|---|
+| A (`tinhne`) | Lê Văn Trung Tính | 2A202603145 | Annotator `c1` & Data Engineer | Gán nhãn `g01-c1` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c1r`); gom đủ 8 ZIP (6 ZIP chính + 2 ZIP overlap), khử PII trong `annotations.xml`, chạy `normalize`, `check`, `compare`, `qc` và đóng gói `submission/`. |
+| B (`ThachDuc123`) | Thạch Trung Đức | 2A202603141 | Annotator `c2`, Overlap Annotator `c1-r2` & QC | Gán nhãn `g01-c2` (video `simulated_gray` + 4 ảnh landmark gồm ảnh thật `g01-c2r`); gán độc lập bản overlap `g01-c1-r2` (video `g01-c1` + 3 ảnh tổng hợp); chuẩn bị và điền phiếu `qc/qc_form.csv`. |
+| C (`quangthang311`) | Đinh Quang Thắng | 2A202603152 | Annotator `c3`, Reviewer/Adjudicator & Report | Gán nhãn `g01-c3` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c3r`); đối chiếu flag trên CVAT để ghi `qc/review_log.csv`, phân xử bất đồng giữa `c1` và `c1-r2`, soạn `submission/README.md` và `submission/report.md`. |
 
 ## Quy trình lệnh chạy lại (Reproducible Commands)
 
@@ -92,4 +92,4 @@ python -m dms_lab qc --input qc/qc_input_after.yaml --before qc/qc_input_before.
 - `qc/`: báo cáo `before/` và `after/` (`issues.csv`, `summary.json`, `report.html`), `review_log.csv`, `agreement.json`, `qc_form.csv`, `qc_summary.json`.
 - `report.md`: báo cáo chi tiết ca khó, số liệu QC trước/sau, phân xử bất đồng và phân tích hạn chế.
 
-> Lưu ý bảo mật & bản quyền: Không đưa ảnh/video (`data/prepared/`), `.env`, hay thông tin định danh cá nhân (tên thật, MSSV, email) vào `submission/`.
+> Lưu ý bảo mật & bản quyền: Không đưa ảnh/video (`data/prepared/`), `.env`, hay email cá nhân vào `submission/`.
