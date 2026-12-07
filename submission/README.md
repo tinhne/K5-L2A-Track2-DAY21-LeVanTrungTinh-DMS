@@ -12,9 +12,9 @@ Thư mục nộp bài của nhóm `day21-g01` (`driver_id=drv-g01`) cho bài lab
 
 | Thành viên | Vai trò | Đóng góp |
 |---|---|---|
-| A | Annotator `c1` & Data Engineer | Gán nhãn `g01-c1` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c1r`); gom đủ 8 ZIP (6 ZIP chính + 2 ZIP overlap), khử PII trong `annotations.xml`, chạy `normalize`, `check`, `compare`, `qc` và đóng gói `submission/`. |
-| B | Annotator `c2`, Overlap Annotator `c1-r2` & QC | Gán nhãn `g01-c2` (video `simulated_gray` + 4 ảnh landmark gồm ảnh thật `g01-c2r`); gán độc lập bản overlap `g01-c1-r2` (video `g01-c1` + 3 ảnh tổng hợp); chuẩn bị và điền phiếu `qc/qc_form.csv`. |
-| C | Annotator `c3`, Reviewer/Adjudicator & Report | Gán nhãn `g01-c3` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c3r`); đối chiếu flag trên CVAT để ghi `qc/review_log.csv`, phân xử bất đồng giữa `c1` và `c1-r2`, soạn `submission/README.md` và `submission/report.md`. |
+| A (`tinhne`) | Annotator `c1` & Data Engineer | Gán nhãn `g01-c1` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c1r`); gom đủ 8 ZIP (6 ZIP chính + 2 ZIP overlap), khử PII trong `annotations.xml`, chạy `normalize`, `check`, `compare`, `qc` và đóng gói `submission/`. |
+| B (`ThachDuc123`) | Annotator `c2`, Overlap Annotator `c1-r2` & QC | Gán nhãn `g01-c2` (video `simulated_gray` + 4 ảnh landmark gồm ảnh thật `g01-c2r`); gán độc lập bản overlap `g01-c1-r2` (video `g01-c1` + 3 ảnh tổng hợp); chuẩn bị và điền phiếu `qc/qc_form.csv`. |
+| C (`quangthang311`) | Annotator `c3`, Reviewer/Adjudicator & Report | Gán nhãn `g01-c3` (video state/event + 4 ảnh landmark gồm ảnh thật `g01-c3r`); đối chiếu flag trên CVAT để ghi `qc/review_log.csv`, phân xử bất đồng giữa `c1` và `c1-r2`, soạn `submission/README.md` và `submission/report.md`. |
 
 ## Quy trình lệnh chạy lại (Reproducible Commands)
 
